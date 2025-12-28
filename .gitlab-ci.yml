@@ -1,9 +1,12 @@
+image: alpine:latest
+
 pages:
+  stage: deploy
   script:
-    - echo "Deploying static site"
+    - echo 'Nothing to do...'
   artifacts:
     paths:
-      - public
+      - public/
   only:
-    - public
+    - main
 
