@@ -1,0 +1,9 @@
+pages:
+  script:
+    - echo "Deploying static site"
+  artifacts:
+    paths:
+      - public
+  only:
+    - public
+
